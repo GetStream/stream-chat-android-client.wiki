@@ -1,4 +1,4 @@
-The API for handling events from Chat has been updated, to make it simpler to use - and harder to misuse. We strongly suggest migrating to the new APIs.
+The API for handling events from Chat has been updated in 1.15.6, to make it simpler to use - and harder to misuse. We strongly suggest migrating to the new APIs.
 
 The main change is that the intermediate `ChatObservable` class is being removed, and instead of chaining operators onto that and then subscribing to it, you can call `subscribe`-like methods on the `ChatClient` or `ChannelController` objects directly.
 
